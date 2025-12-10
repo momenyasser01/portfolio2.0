@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 const Hero = () => {
   return (
     <div className="text-center mb-12">
@@ -12,7 +14,7 @@ const Hero = () => {
         </p>
         <p className="text-base md:text-lg text-gray-500 max-w-2xl mx-auto">
           Previously Software Engineer Intern at{' '}
-          <span className="text-blue-400">ITWorx</span>
+          <Link target="_blank" rel="noopener noreferrer" href={"https://itworx.com"} className="text-blue-400">ITWORX</Link>
         </p>
       </div>
       <div className="flex flex-wrap justify-center gap-2 md:gap-3 mb-6 md:mb-8">
